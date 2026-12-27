@@ -1,0 +1,24 @@
+[project]
+name = "mini-clinical-data-platform"
+version = "1.0.0"
+requires-python = ">=3.11"
+description = "Privacy-preserving clinical data pipeline and query API"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_ignores = true
+disallow_untyped_defs = true
+check_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

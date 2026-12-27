@@ -1,0 +1,32 @@
+# Raw data and derived databases
+coherent-clinical-data-csv/
+data/
+*.csv
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.parquet
+
+# Secrets and local keys
+.env
+*.secret
+*.key
+.hmac_secret
+
+# Runtime outputs and logs
+output/
+logs/
+audit.jsonl
+receipt.json
+
+# Personal notes
+DEMO_SCRIPT.md
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
