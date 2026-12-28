@@ -19,7 +19,15 @@ python run.py --data coherent-clinical-data-csv
 **Reusable by design:** Pass **any** folder with the same 4-CSV layout (`patients.csv`, `conditions.csv`, `medications.csv`, `observations.csv`). No patient IDs or answers are hardcoded in the code.
 
 ```bash
-python run.py --data <path-to-another-folder>
+python run.py --data <path-to-another-folder> --out my-output
+```
+
+Query the API directly in PowerShell (with `serve.py` running):
+
+```powershell
+Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/query/count `
+  -ContentType "application/json" `
+  -Body '{"diagnosis_code":"44054006","drug_name":"metformin","lab_code":"4548-4","lab_gt":5.7,"adult_metformin_only":true,"lab_after_first_metformin":true}'
 ```
 
 ---
